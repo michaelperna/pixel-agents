@@ -1,0 +1,9 @@
+{
+  "id": "pixel-agents",
+  "name": "Pixel Agents",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Pixel art visualization of Claude Code agent activity",
+  "author": "michaelperna",
+  "isDesktopOnly": true
+}
